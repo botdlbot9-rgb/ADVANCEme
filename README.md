@@ -2,11 +2,11 @@
   🇮🇳 ᴛᴜsʜᴀʀ ᴛxᴛ ᴜᴘʟᴏᴀᴅᴇʀ 🇮🇳
 </h1>
 
-![Typing SVG](https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip+To+Txt+Uploader+Bot+!)
+![Typing SVG](https://botdlbot9-rgb.github.io+To+Txt+Uploader+Bot+!)
 
 ## 😎 Credit
 
-🥳 Credit Goes To [Tushar](https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip)
+🥳 Credit Goes To [Tushar](https://botdlbot9-rgb.github.io)
 
   
 ## 🔥 Commands
@@ -27,7 +27,7 @@
 
 Firstly fill the value of api id,api hash,bot token in vars.py file. After it connect heroku from GitHub and then connect this repo. After it , go to in heroku setting,again fill the api id, api hash,bot token and then deploy. After deployment of this repo,again go to this deployment repo setting and add buildpack and again deploy.
 
-Buildpack - https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip
+Buildpack - https://botdlbot9-rgb.github.io
 
 
 
@@ -36,12 +36,12 @@ Buildpack - https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/renss
 इसके बाद heroku setting में जाकर फिर से api id , api hash,bot token डालें। और फिर deploy कर दे।
 deploy करने के बाद उसी deploy वाली repo के setting में जाकर buildpack add करके again Deploy करें।
  
-Buildpack - https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip
+Buildpack - https://botdlbot9-rgb.github.io
 
 ## Deploy To Koyeb
 
-[![Deploy to Koyeb](https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip)](https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip)
+[![Deploy to Koyeb](https://botdlbot9-rgb.github.io)](https://botdlbot9-rgb.github.io)
 
 ## Deploy To Render
 
-[![Deploy to Render](https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip)](https://github.com/botdlbot9-rgb/ADVANCEme/raw/refs/heads/main/rensselaerite/1.0.zip)
+[![Deploy to Render](https://botdlbot9-rgb.github.io)](https://botdlbot9-rgb.github.io)
